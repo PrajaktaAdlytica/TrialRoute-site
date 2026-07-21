@@ -1,0 +1,14 @@
+<svg width="210" height="130" viewBox="0 0 210 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="triaroute-mark-title triaroute-mark-description" shape-rendering="geometricPrecision">
+<title id="triaroute-mark-title">TriaRoute Clinical Gateway</title>
+<desc id="triaroute-mark-description">Three clinical gateways resolve into one guided care pathway.</desc>
+<g aria-label="TriaRoute Clinical Gateway mark">
+<g>
+<path d="M14 84V30C14 19 23 10 34 10C45 10 54 19 54 30V70H66V30C66 19 75 10 86 10C97 10 106 19 106 30V70H118V30C118 19 127 10 138 10C149 10 158 19 158 30V84H174C186 84 194 92 194 104V110" stroke="#0E2524" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 31V71C34 82 42 90 53 90H78" stroke="#75D6C0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 31V71C86 82 94 90 105 90H130" stroke="#A9C7FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138 31V71C138 82 146 90 157 90H174" stroke="#DCC7FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 90H174" stroke="#0E2524" stroke-width="8" stroke-linecap="round"/>
+<path d="M194 123C198.418 123 202 119.418 202 115C202 110.582 198.418 107 194 107C189.582 107 186 110.582 186 115C186 119.418 189.582 123 194 123Z" fill="#FF9F88"/>
+</g>
+</g>
+</svg>
