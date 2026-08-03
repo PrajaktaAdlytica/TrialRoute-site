@@ -47,7 +47,7 @@ export function Footer() {
   return <footer className="footer"><div className="footer-top"><div className="footer-brand"><Image src="/brand/logo-reverse.svg" width={180} height={48} alt="TriaRoute"/><p>AI triage, routing and care navigation for European healthcare systems.</p><small>Fictional demonstration company</small></div>
     <FooterColumn title="Product" links={[["Intake","/product/intake"],["Route","/product/route"],["Summary","/product/summary"],["Platform","/platform"]]}/>
     <FooterColumn title="Solutions" links={solutionLinks.map(([n,h])=>[n,h])}/>
-    <FooterColumn title="Company" links={[["About","/company"],["Governance","/governance"],["Pricing","/pricing"],["Contact","/contact"]]}/>
+    <FooterColumn title="Company" links={[["About","/company"],["TipHub announcement","/news/tiphub-allocation"],["Governance","/governance"],["Pricing","/pricing"],["Contact","/contact"]]}/>
     <FooterColumn title="Legal" links={[["Privacy","/privacy"],["Security","/security"],["Accessibility","/accessibility"],["Terms","/terms"]]}/>
   </div><div className="footer-bottom"><span>© 2026 TriaRoute. Demonstration website.</span><span>Warsaw, Poland · hello@triaroute.com</span></div></footer>;
 }

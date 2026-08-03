@@ -9,7 +9,7 @@ const routes = [
   "/platform", "/solutions", "/solutions/clinics", "/solutions/hospital-opds",
   "/solutions/insurers", "/solutions/telemedicine", "/governance", "/pricing",
   "/company", "/contact", "/demo", "/sign-in", "/privacy", "/security",
-  "/accessibility", "/terms",
+  "/accessibility", "/terms", "/news/tiphub-allocation",
 ];
 
 for (const [name, viewport] of [["desktop", { width: 1440, height: 1000 }], ["mobile", { width: 390, height: 844 }]]) {

@@ -8,6 +8,7 @@ import "./homepage-refine.css";
 import "./premium-story.css";
 import "./conversion-pages.css";
 import "./video-entry-hero.css";
+import "./tiphub-announcement.css";
 
 const bodyFont = DM_Sans({ subsets: ["latin"], variable: "--font-dm" });
 const headingFont = Instrument_Sans({ subsets: ["latin"], variable: "--font-instrument" });

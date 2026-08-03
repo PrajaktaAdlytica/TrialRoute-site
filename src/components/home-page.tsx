@@ -11,6 +11,7 @@ import {
 import { Footer, Header } from "./site-shell";
 import { EntryLandscape3D } from "./entry-landscape-3d";
 import { VideoEntryHero } from "./video-entry-hero";
+import { PortfolioAnnouncement } from "./portfolio-announcement";
 
 const products = [
   { number: "01", name: "Intake", color: "mint", title: "Capture what matters.", copy: "Adaptive questions turn fragmented patient language into structured, reviewable context.", href: "/product/intake" },
@@ -147,7 +148,7 @@ export function HomePage() {
 
     <section className="governance-scene"><Image className="garden-image" src="/images/signal-garden.png" alt="Branching signal garden illustrating governed pathways" fill sizes="100vw"/><div className="governance-panel"><p className="eyebrow">Governance grows with the system</p><h2>A visible route is a governable route.</h2><p>Every recommendation is designed to be reviewable, traceable and bounded by the policies of the organisation using it.</p><ul><li><i className="mint"/><strong>Human review</strong><span>Approval and escalation remain explicit.</span></li><li><i className="blue"/><strong>Policy controls</strong><span>Routing logic reflects local pathways.</span></li><li><i className="lilac"/><strong>Audit trail</strong><span>Inputs, rationale and actions stay connected.</span></li></ul><Link className="button secondary" href="/governance">Explore governance <ArrowRight size={18}/></Link></div></section>
 
-    <TrustRail/><Testimonial/><HomePricing/><FAQ/>
+    <TrustRail/><PortfolioAnnouncement/><Testimonial/><HomePricing/><FAQ/>
     <section className="home-final"><div className="final-mark"><i/><i/><i/><b/></div><p className="eyebrow">The pathway converges</p><h2>Turn every patient signal into a safer next step.</h2><p>Explore a focused workflow using the pathways, controls and operating constraints that matter to your team.</p><Link className="button inverse" href="/demo">Request demo <ArrowRight size={18}/></Link></section>
   </main><Footer/></div>;
 }
