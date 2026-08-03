@@ -34,12 +34,12 @@ export function Header({ variant = "default" }: { variant?: "default" | "entry" 
         <div className="nav-menu"><button aria-expanded={open === "solutions"} onClick={() => setOpen(open === "solutions" ? null : "solutions")}>Solutions <ChevronDown size={15}/></button>
           {open === "solutions" && <div className="dropdown">{solutionLinks.map(([name, href]) => <Link key={href} href={href}>{name}<ArrowRight size={15}/></Link>)}</div>}
         </div>
-        <Link href="/platform">Platform</Link><Link href="/pricing">Pricing</Link><Link href="/company">Company</Link><Link href="/contact">Contact</Link>
+        <Link href="/platform">Platform</Link><Link href="/pricing">Pricing</Link><Link href="/company">Company</Link><Link href="/news/tiphub-allocation">Announcement</Link><Link href="/contact">Contact</Link>
       </nav>
       <div className="nav-actions"><Link className="signin" href="/sign-in">Sign in</Link><Link className="button primary small" href="/demo">Request demo <ArrowRight size={17}/></Link></div>
       <button className="mobile-toggle" onClick={() => setMobile(!mobile)} aria-label={mobile ? "Close menu" : "Open menu"}>{mobile ? <X/> : <Menu/>}</button>
     </div>
-    {mobile && <div className="mobile-sheet"><div className="mobile-links"><span>Product</span>{productLinks.map(([n,h])=><Link href={h} key={h}>{n}</Link>)}<span>Solutions</span>{solutionLinks.map(([n,h])=><Link href={h} key={h}>{n}</Link>)}<Link href="/platform">Platform</Link><Link href="/pricing">Pricing</Link><Link href="/company">Company</Link><Link href="/contact">Contact</Link><Link href="/sign-in">Sign in</Link></div><Link className="button primary" href="/demo">Request demo <ArrowRight size={18}/></Link></div>}
+    {mobile && <div className="mobile-sheet"><div className="mobile-links"><span>Product</span>{productLinks.map(([n,h])=><Link href={h} key={h}>{n}</Link>)}<span>Solutions</span>{solutionLinks.map(([n,h])=><Link href={h} key={h}>{n}</Link>)}<Link href="/platform">Platform</Link><Link href="/pricing">Pricing</Link><Link href="/company">Company</Link><Link href="/news/tiphub-allocation">Announcement</Link><Link href="/contact">Contact</Link><Link href="/sign-in">Sign in</Link></div><Link className="button primary" href="/demo">Request demo <ArrowRight size={18}/></Link></div>}
   </header>;
 }
 
