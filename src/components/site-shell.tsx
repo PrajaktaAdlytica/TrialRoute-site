@@ -49,6 +49,6 @@ export function Footer() {
     <FooterColumn title="Solutions" links={solutionLinks.map(([n,h])=>[n,h])}/>
     <FooterColumn title="Company" links={[["About","/company"],["TipHub announcement","/news/tiphub-allocation"],["Governance","/governance"],["Pricing","/pricing"],["Contact","/contact"]]}/>
     <FooterColumn title="Legal" links={[["Privacy","/privacy"],["Security","/security"],["Accessibility","/accessibility"],["Terms","/terms"]]}/>
-  </div><div className="footer-bottom"><span>© 2026 TriaRoute. Demonstration website.</span><span>Warsaw, Poland · hello@triaroute.com</span></div></footer>;
+  </div><div className="footer-bottom"><span>© 2026 TriaRoute. Demonstration website.</span><span>Chania, Greece · 228 235 7495 · hello@triaroute.com</span></div></footer>;
 }
 function FooterColumn({title,links}:{title:string;links:string[][]}) { return <div className="footer-col"><strong>{title}</strong>{links.map(([n,h])=><Link key={h} href={h}>{n}</Link>)}</div> }

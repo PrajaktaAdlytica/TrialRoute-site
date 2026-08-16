@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FormEvent, useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, CalendarClock, Check, ClipboardCheck, Eye, EyeOff, FileText, LockKeyhole, Mail, MapPin, ShieldCheck, Users, Workflow } from "lucide-react";
+import { ArrowLeft, ArrowRight, CalendarClock, Check, ClipboardCheck, Eye, EyeOff, FileText, LockKeyhole, Mail, MapPin, Phone, ShieldCheck, Users, Workflow } from "lucide-react";
 import type { PageContent } from "@/lib/content";
 import { DemoForm } from "./demo-form";
 import { Footer, Header } from "./site-shell";
@@ -41,7 +41,7 @@ export function DemoContactPage({page}:{page:PageContent}){
       </div>
     </section>
 
-    <section id="pathway-brief" className="pathway-brief brief-reveal"><header><p className="eyebrow">YOUR PATHWAY BRIEF</p><h2>Enough context for a useful first conversation.</h2><p>About three minutes. Please do not include patient-identifiable or confidential clinical information.</p></header><div className="brief-layout"><DemoForm/><aside className="brief-contact"><header><span>TRIAROUTE · WARSAW</span><b>CONTACT</b></header><ContactLine icon={<Mail/>} label="Email" value="hello@triaroute.com"/><ContactLine icon={<MapPin/>} label="Office" value="ul. Twarda 18, 00-105 Warszawa"/><ContactLine icon={<CalendarClock/>} label="Hours" value="Mon-Fri · 09:00-17:00 CET"/><ContactLine icon={<ShieldCheck/>} label="Handling" value="Business contact details only"/><footer>Fictional company and contact details for this demonstration.</footer></aside></div></section>
+    <section id="pathway-brief" className="pathway-brief brief-reveal"><header><p className="eyebrow">YOUR PATHWAY BRIEF</p><h2>Enough context for a useful first conversation.</h2><p>About three minutes. Please do not include patient-identifiable or confidential clinical information.</p></header><div className="brief-layout"><DemoForm/><aside className="brief-contact"><header><span>TRIAROUTE · CHANIA</span><b>CONTACT</b></header><ContactLine icon={<Mail/>} label="Email" value="hello@triaroute.com"/><ContactLine icon={<MapPin/>} label="Office" value="8534 Victoria Avenue, Chania, CRE 73132, Greece"/><ContactLine icon={<Phone/>} label="Phone" value="228 235 7495"/><ContactLine icon={<ShieldCheck/>} label="Handling" value="Business contact details only"/><footer>Fictional company and contact details for this demonstration.</footer></aside></div></section>
 
     <section className="prepare-section brief-reveal"><header><p className="eyebrow">PREPARE THE ROOM</p><h2>Bring the pathway, the pressure and the people who own it.</h2><p>The best working sessions begin with the real operating constraints, not a polished future-state diagram.</p></header><div className="prepare-list">{[
       ["01","Current intake form or referral","The entry point patients and partners use today."],
