@@ -20,7 +20,7 @@ const fustatFont = Fustat({ subsets: ["latin"], variable: "--font-fustat" });
 
 export const metadata: Metadata = {
   title: { default: "TriaRoute | AI care navigation", template: "%s | TriaRoute" },
-  description: "AI triage, routing and care navigation for European healthcare systems.",
+  description: "AI triage, routing and care navigation for global healthcare systems.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

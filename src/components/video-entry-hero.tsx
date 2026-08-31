@@ -80,7 +80,7 @@ export function VideoEntryHero({ sectionRef }: { sectionRef: React.RefObject<HTM
       <div className="video-entry-badge"><span><Star size={12} fill="currentColor"/> New</span><p>Care navigation, made operational</p></div>
       <header>
         <h1 id="video-entry-title">Turn every patient signal into the right next step.</h1>
-        <p>TriaRoute helps European care teams structure intake, route demand and prepare a reviewable handoff before pressure reaches the clinician.</p>
+        <p>TriaRoute helps global care teams structure intake, route demand and prepare a reviewable handoff before pressure reaches the clinician.</p>
       </header>
       <form className="pathway-prompt" onSubmit={submit}>
         <div className="pathway-prompt-meta">

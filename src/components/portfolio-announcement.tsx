@@ -31,7 +31,7 @@ export function PortfolioAnnouncement() {
     <div className="portfolio-announcement-copy">
       <p className="eyebrow">A new company-building partnership</p>
       <h2 id="portfolio-announcement-title">TipHub announces a <em>$525K allocation</em> to TriaRoute.</h2>
-      <p>TriaRoute is joining the TipHub portfolio as it builds healthcare AI and care-routing infrastructure for overloaded European care systems.</p>
+      <p>TriaRoute is joining the TipHub portfolio as it builds healthcare AI and care-routing infrastructure for overloaded global care systems.</p>
       <div className="portfolio-announcement-actions">
         <Link className="button inverse" href="/news/tiphub-allocation">Read the announcement <ArrowRight size={17}/></Link>
         <a href={TIPHUB_ANNOUNCEMENT_URL} target="_blank" rel="noreferrer">Visit TipHub <ArrowUpRight size={16}/></a>
